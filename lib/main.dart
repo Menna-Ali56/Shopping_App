@@ -1,7 +1,7 @@
 import 'package:cartizy_app/feature/app_section/app_section.dart';
 import 'package:cartizy_app/feature/app_section/app_section.dart';
-import 'package:cartizy_app/feature/auth/view/login_screen.dart';
-import 'package:cartizy_app/feature/auth/view/register_screen.dart';
+import 'package:cartizy_app/feature/auth/presentation/view/login_screen.dart';
+import 'package:cartizy_app/feature/auth/presentation/view/register_screen.dart';
 import 'package:cartizy_app/feature/onboarding/onboarding_screen.dart';
 import 'package:flutter/material.dart';
 

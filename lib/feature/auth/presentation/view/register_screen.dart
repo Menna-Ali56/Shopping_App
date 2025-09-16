@@ -1,4 +1,4 @@
-import 'package:cartizy_app/feature/auth/view/login_screen.dart';
+import 'package:cartizy_app/feature/auth/presentation/view/login_screen.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:cartizy_app/core/common/widget/custom_form_text_fiel.dart';

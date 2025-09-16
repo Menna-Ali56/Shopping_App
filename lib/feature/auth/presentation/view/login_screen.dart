@@ -1,6 +1,6 @@
 import 'package:cartizy_app/core/common/widget/custom_form_text_fiel.dart';
 import 'package:cartizy_app/core/utils/validator_functions.dart';
-import 'package:cartizy_app/feature/auth/view/register_screen.dart';
+import 'package:cartizy_app/feature/auth/presentation/view/register_screen.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
