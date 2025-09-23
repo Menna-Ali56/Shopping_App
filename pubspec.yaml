@@ -34,19 +34,19 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  #? Networking packages
-  
-  #? Local storage packages
   shared_preferences: ^2.5.3
-  #? ui package
   toastification: ^3.0.3
   flutter_svg: ^2.2.0
   skeletonizer: ^1.4.3
   flutter_native_splash: ^2.4.4
-  http: ^1.4.0
+  http: ^1.5.0
   smooth_page_indicator: ^1.2.1
   animate_do: ^4.2.0
   flutter_bloc: ^9.1.1
+  cached_network_image: ^3.4.1
+  iconly: ^1.0.1
+
+
 
 dev_dependencies:
   flutter_test:
@@ -73,7 +73,7 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
     - assets/icons/
-    - assets/images/
+    - assets/image/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

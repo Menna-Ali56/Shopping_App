@@ -1,8 +1,12 @@
 import 'package:cartizy_app/feature/cart/view/cart_screen.dart';
 import 'package:cartizy_app/feature/favorite/view/favorite_screen.dart';
-import 'package:cartizy_app/feature/home/view/home_screen.dart';
+import 'package:cartizy_app/feature/home/domain/use_case/get_categories_usecase.dart';
+import 'package:cartizy_app/feature/home/domain/use_case/get_product_usecase.dart';
+import 'package:cartizy_app/feature/home/presentation/view/home_screen.dart';
+import 'package:cartizy_app/feature/home/presentation/view_model/home_cubit.dart';
 import 'package:cartizy_app/feature/profile/view/profile_screen.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
 
 class AppSection extends StatefulWidget {
@@ -15,7 +19,12 @@ class AppSection extends StatefulWidget {
 
 class _AppSectionState extends State<AppSection> {
   List<Widget> widgetList = [
-    HomeScreen(),
+    BlocProvider(
+      create: (context) => HomeCubit(injectablCategoriesUsecase(),injectableProductUsecase())
+        ..getAllCategories()
+        ..getAllProducts(),
+      child: HomeScreen(),
+    ),
     CartScreen(),
     FavoriteScreen(),
     ProfileScreen(),
@@ -26,6 +35,7 @@ class _AppSectionState extends State<AppSection> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.white,
       bottomNavigationBar: BottomNavigationBar(
         unselectedFontSize: 13,
         selectedFontSize: 14,

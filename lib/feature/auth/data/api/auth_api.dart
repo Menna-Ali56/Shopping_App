@@ -13,6 +13,7 @@ class AuthApi {
   static AuthApi get instance => _instance ??= AuthApi._();
 
   /// https://api.escuelajs.co/api/v1/users/
+
   Future<NetworkResult<RegisterResponseDto>> register(RegisterRequestDto request) async {
     try {
       Uri url = Uri.https("api.escuelajs.co", "/api/v1/users/");

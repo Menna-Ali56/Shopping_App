@@ -1,7 +1,7 @@
 import 'package:cartizy_app/feature/app_section/app_section.dart';
-import 'package:cartizy_app/feature/app_section/app_section.dart';
 import 'package:cartizy_app/feature/auth/presentation/view/login_screen.dart';
 import 'package:cartizy_app/feature/auth/presentation/view/register_screen.dart';
+import 'package:cartizy_app/feature/home/presentation/view/home_screen.dart';
 import 'package:cartizy_app/feature/onboarding/onboarding_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -22,7 +22,9 @@ class MyApp extends StatelessWidget {
         LoginScreen.routeName: (context) => const LoginScreen(),
         RegisterScreen.routeName: (context) => const RegisterScreen(),
         AppSection.routeName: (context) => const AppSection(),
+        HomeScreen.routeName: (context) => const HomeScreen(),
       },
     );
   }
 }
+

@@ -167,8 +167,8 @@ class CartBodyWidget extends StatelessWidget {
                     height: 50,
                     onPressed: () {},
                     color: Color(0xff212121),
-                    shape:
-                        RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(10)),
                     child: Text(
                       "Checkout",
                       style: TextStyle(
